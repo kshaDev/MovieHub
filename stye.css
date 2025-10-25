@@ -110,3 +110,28 @@ h1,h2{
 #add-movie label{
     line-height: 52px;
 }
+@media (max-width: 600px) {
+    #add-movie {
+        width: 100%;
+        margin: 0;
+        padding: 0 10px;
+    }
+
+    #add-movie input {
+        width: 60%;
+        font-size: 14px;
+    }
+
+    #add-movie button {
+        width: 35%;
+        font-size: 14px;
+    }
+
+    #movie-list {
+        margin: 10px;
+    }
+
+    body {
+        background-size: cover;
+    }
+}
