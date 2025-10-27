@@ -22,7 +22,7 @@ h1,h2{
 }
 
 #page-banner{
-    background-image: url("/mini proj2/img/movie.jpg");
+    background-image: url("img/movie.jpg");
     background-size: 100%;
     align-items: center;
     padding: 10px 0;
